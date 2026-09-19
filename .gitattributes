@@ -1,0 +1,12 @@
+# Store text files with LF so clones on Mac and Windows do not show line-ending-only changes.
+# Git still checks out whatever the platform needs; only the stored form is normalized.
+* text=auto eol=lf
+
+# FileMaker clipboard exports: keep exactly as committed, FileMaker is sensitive to line endings
+*.fmscript.txt -text
+*.fmxmlsnippet.xml -text
+
+# Windows scripts need CRLF to run
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
